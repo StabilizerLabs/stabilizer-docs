@@ -51,11 +51,11 @@ Read the full technical specification in our [whitepaper](https://stabilizer-1.g
 
 ### Core Protocol
 - **stabilizer-contracts** - Smart contracts (releasing Phase 2)
-- **[stabilizer-sdk](https://github.com/stabilizer-finance/stabilizer-sdk)** - Developer SDK (coming soon)
+- **stabilizer-sdk** - Developer SDK (coming soon)
 
 ### Documentation & Tools
-- **[stabilizer-docs](https://github.com/stabilizer-finance/stabilizer-docs)** - Technical documentation
-- **[stabilizer-frontend](https://github.com/stabilizer-finance/stabilizer-frontend)** - Web interface (coming soon)
+- **[stabilizer-docs](https://github.com/StabilizerLabs/stabilizer-docs)** - Technical documentation
+- **stabilizer-frontend** - Web interface (coming soon)
 
 ---
 
@@ -116,7 +116,7 @@ Interested in integrating Stabilizer or building on top of the protocol?
 
 - Join our [Discord developer channel](https://discord.com/invite/xuAZFZuhBY)
 - Read the [technical documentation](https://stabilizer-1.gitbook.io/stabilizer-docs)
-- Check the [integration guide](docs/integration.md) (coming soon)
+- Check the integration guide (coming soon)
 
 ---
 
@@ -132,7 +132,7 @@ Security is our top priority. Our contracts will undergo multiple professional a
 
 ## 📄 License
 
-Documentation and non-core code are released under the MIT License.
+Documentation and non-core code are released under the [MIT License](LICENSE).
 
 
 ---
